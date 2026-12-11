@@ -1,6 +1,6 @@
-﻿{
-    "version":  "2026.12.11.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.11.0/PoE2Toolkit-2026.12.11.0.zip",
-    "sha256":  "1d266eed83c272bbeb3ed38d723bdb48be259ebef4e3b2a7f1b42662dc90886d",
-    "notes":  "First self-updating build: boss aim, spirit spears, hover-cast and Frost Bomb fixes for 1.0."
+{
+    "version":  "2026.12.11.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.11.1/PoE2Toolkit-2026.12.11.1.zip",
+    "sha256":  "cb71ae58b2c81bb9136b56e81a263fdc85a12c3ee3462c3c55204f488c7cf138",
+    "notes":  "Updater fixes; includes the 1.0 boss aim, spirit spear, hover-cast and Frost Bomb fixes."
 }
