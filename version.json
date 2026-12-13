@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13.4",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.13.4/PoE2Toolkit-2026.12.13.4.zip",
-    "sha256":  "5fd411034e1687e33cd8dcc371f1b73515214905890284ededec4c01c14fd9f0",
-    "notes":  "Fixed:\n- Auto-cast now works while you are attacking. The key is held until the game takes the press.\n- Skill recharges are now read for every skill, not only the first. Auto-cast waits for them properly and cooldown icons show for all skills.\n- Cooldown icons no longer overlap NPC dialogue and pop-up windows."
+    "version":  "2026.12.13.5",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.13.5/PoE2Toolkit-2026.12.13.5.zip",
+    "sha256":  "a214440dad5ca7f00ba33d8b5646cb9cedf5ae9b60fd6711657dc5e802536585",
+    "notes":  "New:\n- Auto-cast can spend a charge to skip a recharge. Turn it on per skill in F12, Auto-cast. Frenzy Charges for Ice-Tipped Arrows. Endurance Charges for Arctic Howl, Ferocious Roar, Fortifying Cry, Infernal Cry and Seismic Cry. Off by default.\n\nFixed:\n- Nothing is pressed while you are typing in chat."
 }
