@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.13.0/PoE2Toolkit-2026.12.13.0.zip",
-    "sha256":  "f196be2c8f470a20375e47fd2d985ce3aa0ccf3c270c2f40aa4fc7d3ef15e846",
-    "notes":  "Updated for the 12 Dec game patch so the map shows again. New: map icons (magic and rare chests look different), walls you have walked past turn orange, shrines pointed out on screen, dangerous monster mods named under health bars, freeze and electrocute warnings, a list of what the area holds, and good items outlined in your bag with a choice of gear types. Fixed: skill DPS, auto cast no longer breaks a held Snipe channel, the map no longer vanishes when no monsters are near."
+    "version":  "2026.12.13.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.13.1/PoE2Toolkit-2026.12.13.1.zip",
+    "sha256":  "a077326421fce85f183746b0a5ca911c308f1cee73369bad4845e4da9a7476bd",
+    "notes":  "New: ground you have not walked is fogged on the map (replaces the orange walls), very valuable drops flash and ring, a self buff auto cast type that only casts with monsters about, rules for energy shield, buffs and debuffs, an optional best spot marker, a one click theme, and best times for each zone on the levelling guide. Auto cast: stops in town and hideout, does not recast a skill while its buff is up, and backs off with a note when a skill will not fire."
 }
