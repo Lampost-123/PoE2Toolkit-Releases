@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.13.2/PoE2Toolkit-2026.12.13.2.zip",
-    "sha256":  "38a48f7f622b14a519b3981f57d70082cc1c132220e4ee4486493e99e8bf8115",
-    "notes":  "New: the good item highlighter can ask for a minimum mod tier, from T1 only up to T9 or better, judged for each kind of gear."
+    "version":  "2026.12.13.3",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.13.3/PoE2Toolkit-2026.12.13.3.zip",
+    "sha256":  "6fbff98395d64e8f080d095facd72c1d75dac1761a57a000b42750d373fedf65",
+    "notes":  "Fixed: explored ground on the map no longer resets when you leave a map and come back."
 }
