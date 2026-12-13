@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.11.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.11.2/PoE2Toolkit-2026.12.11.2.zip",
-    "sha256":  "0f288ea1ecfcaac566ded2d79544507175f1eee5f2575899c26335494c89bf56",
-    "notes":  "Menu now shows the running version and whether an update is waiting, with a check-now button."
+    "version":  "2026.12.13.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.13.0/PoE2Toolkit-2026.12.13.0.zip",
+    "sha256":  "f196be2c8f470a20375e47fd2d985ce3aa0ccf3c270c2f40aa4fc7d3ef15e846",
+    "notes":  "Updated for the 12 Dec game patch so the map shows again. New: map icons (magic and rare chests look different), walls you have walked past turn orange, shrines pointed out on screen, dangerous monster mods named under health bars, freeze and electrocute warnings, a list of what the area holds, and good items outlined in your bag with a choice of gear types. Fixed: skill DPS, auto cast no longer breaks a held Snipe channel, the map no longer vanishes when no monsters are near."
 }
