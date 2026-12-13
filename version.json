@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.13.3",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.13.3/PoE2Toolkit-2026.12.13.3.zip",
-    "sha256":  "6fbff98395d64e8f080d095facd72c1d75dac1761a57a000b42750d373fedf65",
-    "notes":  "Fixed: explored ground on the map no longer resets when you leave a map and come back."
+    "version":  "2026.12.13.4",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.13.4/PoE2Toolkit-2026.12.13.4.zip",
+    "sha256":  "5fd411034e1687e33cd8dcc371f1b73515214905890284ededec4c01c14fd9f0",
+    "notes":  "Fixed:\n- Auto-cast now works while you are attacking. The key is held until the game takes the press.\n- Skill recharges are now read for every skill, not only the first. Auto-cast waits for them properly and cooldown icons show for all skills.\n- Cooldown icons no longer overlap NPC dialogue and pop-up windows."
 }
