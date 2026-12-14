@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.14.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.14.0/PoE2Toolkit-2026.12.14.0.zip",
-    "sha256":  "a8ed95caea97e8f764c7d5c3d7f2ef9b6a1b5b22409ce0691ed54983de8fb7ab",
-    "notes":  "New:\n- Auto-cast has been rebuilt, with its own menu pages. Your old setup carries over, but have a quick look through it in F12, Auto-cast.\n- Marks go first, and you can have a skill go off before your Snipe.\n- A reticle closes in on a frozen monster while Snipe charges. There are sounds for the charge and for freezes too.\n- Your Tornado Shot tornadoes are marked, and a key can be fired when your mouse is on one.\n- Prices are coloured by value, so the good drops stand out. Prices from very little trading are marked.\n- Good items are graded and show each stat\u0027s tier. Each gear slot can want its own stats.\n\nFixed:\n- The map no longer vanishes in parts of big areas, like some Trials of Chaos.\n- Auto-flask now holds back in all the same places auto-cast does, and both pause while the Esc menu is open.\n- Settings are saved more safely."
+    "version":  "2026.12.14.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.14.1/PoE2Toolkit-2026.12.14.1.zip",
+    "sha256":  "68ea1fddb5e702dac61939b09200cf8c77236fcd62a80084d340870990309858",
+    "notes":  "Fixed, boss warnings:\n- Melee swings no longer draw a zone or flash MOVE.\n- Walking, appearing, dodging and summoning are no longer marked as attacks.\n- Attack countdowns only learn from hits that could have come from that attack. Old hit timings are reset, so countdowns settle in again as you play."
 }
