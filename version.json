@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.15.3",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.3/PoE2Toolkit-2026.12.15.3.zip",
-    "sha256":  "7d7da321ab6c55e5e722af6493d4e343eb16ab6cfc999bf1fd1da1ad2a87bf36",
-    "notes":  "New: Expedition tools on the F12 Expedition page, behind a master switch that starts off: remnant warnings, dig marker labels, an explosive planner with the planned blasts drawn on the ground and painted while you place, and a rune stone rewards table with prices. New: a Freeze and shatter page under Automation for crossbow users - Permafrost Bolts on unfrozen monsters, Fragmentation Rounds on frozen ones. Changed: expedition arrows only show in range. Fixed: planned blast circles sat too high on screen."
+    "version":  "2026.12.15.4",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.4/PoE2Toolkit-2026.12.15.4.zip",
+    "sha256":  "68d164871817bb189385d1132f5f53851e7c7c257fe3a16b20727dfc1fa8c8fa",
+    "notes":  "New: Freeze and shatter now has a Reach around the cursor setting (90 by default), so the nearest monster to your cursor counts when none is directly under it. It is also on each skill\u0027s page under More. Fixed: skills saved before the reach existed get the default once."
 }
