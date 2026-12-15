@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.14.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.14.1/PoE2Toolkit-2026.12.14.1.zip",
-    "sha256":  "68ea1fddb5e702dac61939b09200cf8c77236fcd62a80084d340870990309858",
-    "notes":  "Fixed, boss warnings:\n- Melee swings no longer draw a zone or flash MOVE.\n- Walking, appearing, dodging and summoning are no longer marked as attacks.\n- Attack countdowns only learn from hits that could have come from that attack. Old hit timings are reset, so countdowns settle in again as you play."
+    "version":  "2026.12.15.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.0/PoE2Toolkit-2026.12.15.0.zip",
+    "sha256":  "c7345e8caa29c9ab8c3dc9fefc45ec238f4ea903666c5119e7e44c08c2b44260",
+    "notes":  "New:\n- Unit frames: health bars for rare and unique monsters, up to 3 at once, within a range you can change. Move them with the layout editor.\n- Strongbox arrows: a beacon on screen or an arrow at the edge. Choose which kinds show on the Map icons page. Unique boxes always show.\n- League mechanic arrows: Ritual, Breach, Expedition, Essence, Delirium and Abyss. An arrow goes once you have spent a few seconds at it. This is new, so some may not show up yet.\n- The revealed map is kept when you go to town, and for up to 12 hours across a restart.\n\nChanged:\n- The boss cast panel is now off by default. Turn it back on from the warnings settings if you want it.\n\nFixed:\n- Monsters spawned by a strongbox are no longer counted as strongboxes."
 }
