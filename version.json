@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.15.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.2/PoE2Toolkit-2026.12.15.2.zip",
-    "sha256":  "6f9e5b4ff84b026da5f3e5160eb0b144463623197db3566cf6584b864dcc0ec0",
-    "notes":  "New:\n- Expedition helpers, on their own Expedition menu page. A master switch turns them all on or off; it starts off.\n- Remnant warnings say what each remnant does, and dig marker labels say what each marker holds, with an icon for each kind of dig.\n- Expedition planner: suggests where to put the explosives, draws the planned blasts on the ground and numbers them, and paints the next blast from the game\u0027s own placement marker while you place an explosive. The plan is kept while the digs are out of sight.\n- Rune stone rewards are listed as a table with prices on the stone, and only the best price on the large map.\n- Expedition bonuses and logbook areas are read from the map.\n\nChanged:\n- Arrows for league mechanics and expedition points of interest only point at things in range.\n\nFixed:\n- The area hash is read from where it is now, so expedition data follows the game\u0027s layout."
+    "version":  "2026.12.15.3",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.3/PoE2Toolkit-2026.12.15.3.zip",
+    "sha256":  "7d7da321ab6c55e5e722af6493d4e343eb16ab6cfc999bf1fd1da1ad2a87bf36",
+    "notes":  "New: Expedition tools on the F12 Expedition page, behind a master switch that starts off: remnant warnings, dig marker labels, an explosive planner with the planned blasts drawn on the ground and painted while you place, and a rune stone rewards table with prices. New: a Freeze and shatter page under Automation for crossbow users - Permafrost Bolts on unfrozen monsters, Fragmentation Rounds on frozen ones. Changed: expedition arrows only show in range. Fixed: planned blast circles sat too high on screen."
 }
