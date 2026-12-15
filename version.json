@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.15.4",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.4/PoE2Toolkit-2026.12.15.4.zip",
-    "sha256":  "68d164871817bb189385d1132f5f53851e7c7c257fe3a16b20727dfc1fa8c8fa",
-    "notes":  "New: Freeze and shatter now has a Reach around the cursor setting (90 by default), so the nearest monster to your cursor counts when none is directly under it. It is also on each skill\u0027s page under More. Fixed: skills saved before the reach existed get the default once."
+    "version":  "2026.12.15.5",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.5/PoE2Toolkit-2026.12.15.5.zip",
+    "sha256":  "92f583c6be61b3635d7b72074944f985015881862abda8e560dd16c3b57f0bac",
+    "notes":  "New: a Chests first option on the Expedition page. The explosive planner then counts chests for much more and runic monsters for less, so it aims at the loot first. It is off by default."
 }
