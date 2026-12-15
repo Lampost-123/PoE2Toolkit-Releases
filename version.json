@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.15.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.0/PoE2Toolkit-2026.12.15.0.zip",
-    "sha256":  "c7345e8caa29c9ab8c3dc9fefc45ec238f4ea903666c5119e7e44c08c2b44260",
-    "notes":  "New:\n- Unit frames: health bars for rare and unique monsters, up to 3 at once, within a range you can change. Move them with the layout editor.\n- Strongbox arrows: a beacon on screen or an arrow at the edge. Choose which kinds show on the Map icons page. Unique boxes always show.\n- League mechanic arrows: Ritual, Breach, Expedition, Essence, Delirium and Abyss. An arrow goes once you have spent a few seconds at it. This is new, so some may not show up yet.\n- The revealed map is kept when you go to town, and for up to 12 hours across a restart.\n\nChanged:\n- The boss cast panel is now off by default. Turn it back on from the warnings settings if you want it.\n\nFixed:\n- Monsters spawned by a strongbox are no longer counted as strongboxes."
+    "version":  "2026.12.15.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.1/PoE2Toolkit-2026.12.15.1.zip",
+    "sha256":  "a737172de0b8b265f2ff8fedf3fe6fbe30b6b110a3e519df414454229599b1f7",
+    "notes":  "New:\n- Rewards on the expedition\u0027s Runeshape Combinations panel are priced, with the best one framed.\n- Rare item score: rares in vendor and stash windows get a score from 0 to 100 for how sought after their mods are. Set it on the highlighter settings.\n\nChanged:\n- Prices and small labels have a new, easier to read plate.\n- The death warning now only shows for monsters that explode.\n- Price tags on stacked items sit bottom left, so the stack count shows.\n\nFixed:\n- The divine rate could be wrong, showing 1 Divine Orb as more than 1.\n- Unique prices are matched on base type as well, so Runemastered versions no longer widen the range.\n- Small prices in a range are no longer shown as 0.\n- Drop-down lists can be clicked where they hang outside the menu."
 }
