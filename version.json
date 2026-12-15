@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.15.6",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.6/PoE2Toolkit-2026.12.15.6.zip",
-    "sha256":  "fe3a9c6c3c93777548f36cbc5d3a7df06ba44fe3e5a1bf9ec3e1ad88a1a06196",
-    "notes":  "New: the explosive plan is hidden once your explosives have gone off, so the circles do not get in the way of the fight. There is a switch for it on the Expedition page, on by default."
+    "version":  "2026.12.15.7",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.7/PoE2Toolkit-2026.12.15.7.zip",
+    "sha256":  "0353a91bdf83235f7dd187ccf669bb94e0e1cc60f013bfb4dadf6ea650646d52",
+    "notes":  "New: the build import now reads a Maxroll build guide link, not just planner links. Changed: after the explosives go off, the expedition labels, remnant warnings and rune stone rewards are cleared as well as the plan. Fixed: build imports failed on guides that list passive points as plain numbers."
 }
