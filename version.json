@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.15.7",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.7/PoE2Toolkit-2026.12.15.7.zip",
-    "sha256":  "0353a91bdf83235f7dd187ccf669bb94e0e1cc60f013bfb4dadf6ea650646d52",
-    "notes":  "New: the build import now reads a Maxroll build guide link, not just planner links. Changed: after the explosives go off, the expedition labels, remnant warnings and rune stone rewards are cleared as well as the plan. Fixed: build imports failed on guides that list passive points as plain numbers."
+    "version":  "2026.12.15.8",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.8/PoE2Toolkit-2026.12.15.8.zip",
+    "sha256":  "347f94039216dc6de4251e48452094c0cb8c5af93f7ed336bd427d31f8f29fd7",
+    "notes":  "New: the atlas names the maps that hold something (boss, Grand Expedition, unique map, war supplies and more), rates them for you from what they hold, and names conqueror outposts, hideouts and traders. A ratings file in the config folder lets you rate maps yourself, and a setting hides maps rated below a number. New: a large pulsing YOU ARE HERE marker on the atlas. New: a farm counter on the Prices page shows what has dropped this area and per hour. New: campaign places such as bosses, exits and reward spots are named on the map. Changed: expedition labels no longer draw on the large map unless you turn them on."
 }
