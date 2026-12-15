@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.15.8",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.8/PoE2Toolkit-2026.12.15.8.zip",
-    "sha256":  "347f94039216dc6de4251e48452094c0cb8c5af93f7ed336bd427d31f8f29fd7",
-    "notes":  "New: the atlas names the maps that hold something (boss, Grand Expedition, unique map, war supplies and more), rates them for you from what they hold, and names conqueror outposts, hideouts and traders. A ratings file in the config folder lets you rate maps yourself, and a setting hides maps rated below a number. New: a large pulsing YOU ARE HERE marker on the atlas. New: a farm counter on the Prices page shows what has dropped this area and per hour. New: campaign places such as bosses, exits and reward spots are named on the map. Changed: expedition labels no longer draw on the large map unless you turn them on."
+    "version":  "2026.12.15.9",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.9/PoE2Toolkit-2026.12.15.9.zip",
+    "sha256":  "caff0a77c5b1fd4c134438ac8ddc37096a7581e2a8d6dcdd906d3a7ef4e54a1c",
+    "notes":  "Fixed: the expedition plan hid itself part way through placing explosives, because one explosive dropping out of the game for a moment was taken for the blast. It now hides only when most of the nearby explosives go at once."
 }
