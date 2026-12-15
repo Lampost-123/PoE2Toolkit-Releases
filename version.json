@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.15.5",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.5/PoE2Toolkit-2026.12.15.5.zip",
-    "sha256":  "92f583c6be61b3635d7b72074944f985015881862abda8e560dd16c3b57f0bac",
-    "notes":  "New: a Chests first option on the Expedition page. The explosive planner then counts chests for much more and runic monsters for less, so it aims at the loot first. It is off by default."
+    "version":  "2026.12.15.6",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.15.6/PoE2Toolkit-2026.12.15.6.zip",
+    "sha256":  "fe3a9c6c3c93777548f36cbc5d3a7df06ba44fe3e5a1bf9ec3e1ad88a1a06196",
+    "notes":  "New: the explosive plan is hidden once your explosives have gone off, so the circles do not get in the way of the fight. There is a switch for it on the Expedition page, on by default."
 }
