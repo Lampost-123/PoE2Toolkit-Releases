@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.16.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.16.0/PoE2Toolkit-2026.12.16.0.zip",
-    "sha256":  "e78c8e9dffd5d3019db2d6af73d64c5196ed86da2b9948ab547735ce14071a7a",
-    "notes":  "New: one key press places all your expedition explosives for you. It is off until you pick a key on the F12 menu (Expedition), needs automation armed, never detonates, stops if you move the mouse, and can get your account banned. Planned spots have room round them and keep off rune stones. New: bosses that cannot be damaged are marked IMMUNE, and multi-hit attacks count down every blow. Charge skills can be kept for bigger packs, and a held attack can be paused to get a skill in. Fixed: the frozen mark no longer covers health bars or skill timers."
+    "version":  "2026.12.16.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.16.1/PoE2Toolkit-2026.12.16.1.zip",
+    "sha256":  "797c292fdc57b05e6817ccdae86ba76758048822f0713a9a6b37d73ea9da157a",
+    "notes":  "New: item tooltips show each mod\u0027s tier and range without holding Alt, and uniques show how close each roll is to perfect, including when you compare with Shift. It is on by default and can be turned off on the F12 menu. New: uniques get an overall roll score, and unique and rare item marks are easier to tell apart. Fixed: expedition placing no longer clicks over open windows, and the placer says why when it cannot place. Fixed: the overlay keeps off item tooltips. The farm counter is now off unless you turn it on."
 }
