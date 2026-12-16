@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.16.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.16.1/PoE2Toolkit-2026.12.16.1.zip",
-    "sha256":  "797c292fdc57b05e6817ccdae86ba76758048822f0713a9a6b37d73ea9da157a",
-    "notes":  "New: item tooltips show each mod\u0027s tier and range without holding Alt, and uniques show how close each roll is to perfect, including when you compare with Shift. It is on by default and can be turned off on the F12 menu. New: uniques get an overall roll score, and unique and rare item marks are easier to tell apart. Fixed: expedition placing no longer clicks over open windows, and the placer says why when it cannot place. Fixed: the overlay keeps off item tooltips. The farm counter is now off unless you turn it on."
+    "version":  "2026.12.16.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.16.2/PoE2Toolkit-2026.12.16.2.zip",
+    "sha256":  "998979869b46053dc6e6f631b1cb22f83bf2044dd3999401bb02bda74532a425",
+    "notes":  "New: a cast tracker showing your recent casts in order, off by default (F12, Timers). New: Grasping Coffers have their own marker, map icon and switch. Health bars on rare and unique monsters are bigger. Fixed: the map is read again if it does not match where you are standing, as could happen after a death. Fixed: the expedition plan hides once the detonator is set off, and the explosive key is taken more reliably. Fixed: pale skill pictures such as Ice Shot are captured."
 }
