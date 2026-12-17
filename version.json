@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.16.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.16.2/PoE2Toolkit-2026.12.16.2.zip",
-    "sha256":  "998979869b46053dc6e6f631b1cb22f83bf2044dd3999401bb02bda74532a425",
-    "notes":  "New: a cast tracker showing your recent casts in order, off by default (F12, Timers). New: Grasping Coffers have their own marker, map icon and switch. Health bars on rare and unique monsters are bigger. Fixed: the map is read again if it does not match where you are standing, as could happen after a death. Fixed: the expedition plan hides once the detonator is set off, and the explosive key is taken more reliably. Fixed: pale skill pictures such as Ice Shot are captured."
+    "version":  "2026.12.17.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.17.0/PoE2Toolkit-2026.12.17.0.zip",
+    "sha256":  "1fcfe445bd1604ceb48c0cf461c7cb4de4d40a5dce60b78af0604e3de5f64f75",
+    "notes":  "Fixed the map disappearing when you were on your own, such as after dying or clearing an area."
 }
