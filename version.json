@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.18.3",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.18.3/PoE2Toolkit-2026.12.18.3.zip",
-    "sha256":  "6679171e11062b7ad6d9b06ed1412f0ac2b83ca1a6aaa741072358697e8d503a",
-    "notes":  "New faceted look for the map markers and debuff badges: chests, strongboxes, shrines, breaches, NPCs, you, and rare and unique monsters are drawn as cut gems with a soft glow. Magic and rare chests and containers are bigger and ringed in their rarity colour, so they are easy to spot. Breaches show as their own icon on the large map and minimap."
+    "version":  "2026.12.18.4",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.18.4/PoE2Toolkit-2026.12.18.4.zip",
+    "sha256":  "26a3e32874a0f914bd169a2d9ebc20d81239a32f435fb2b6a55bf8c4bf5b58af",
+    "notes":  "The Currency Exchange I Have panel shows what each stack you own is worth, with a total. Atlas map names now come back when you close and reopen the atlas, and stay up through short gaps. Maps whose content was slow to load are picked up sooner."
 }
