@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.18.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.18.1/PoE2Toolkit-2026.12.18.1.zip",
-    "sha256":  "af0bbb7d4f9458345e834a2d025e0227a371e4899f5df71d555ea174a5edfd75",
-    "notes":  "Expeditions: the app now reads the whole map of a Grand Expedition before planning one route for all 15 explosives and holds it instead of reshuffling. Rune stones count toward the plan by their slots, and Opulent stones are wanted earlier. The explosive count is read from the game, laid explosives are remembered if the app restarts, and a second expedition on the same map gets its own plan. A few more place names on the map. Fixes for double casts and stray skill setups."
+    "version":  "2026.12.18.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.18.2/PoE2Toolkit-2026.12.18.2.zip",
+    "sha256":  "6c78c974d3625ff2016a944176142800efcf331e710be4526f31a7f6e2570339",
+    "notes":  "Expeditions: when a map holds more than one expedition, the explosive count now follows the one you are working on, so the second plan no longer shrinks to a single point. Valuable rune stone rewards stand out with a gold band, and the dearest get a frame."
 }
