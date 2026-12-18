@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.18.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.18.0/PoE2Toolkit-2026.12.18.0.zip",
-    "sha256":  "bf2f66c236dc99702100266d7923219730d7b92c8b8d56acd587327dd8076045",
-    "notes":  "Rares are scored for how many useful mods they carry and for top weapon rolls. The explosive count is read from the game, so the expedition plan follows it as you place them. A few more place names on the map. Fixes for double casts and stray skill setups."
+    "version":  "2026.12.18.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.18.1/PoE2Toolkit-2026.12.18.1.zip",
+    "sha256":  "af0bbb7d4f9458345e834a2d025e0227a371e4899f5df71d555ea174a5edfd75",
+    "notes":  "Expeditions: the app now reads the whole map of a Grand Expedition before planning one route for all 15 explosives and holds it instead of reshuffling. Rune stones count toward the plan by their slots, and Opulent stones are wanted earlier. The explosive count is read from the game, laid explosives are remembered if the app restarts, and a second expedition on the same map gets its own plan. A few more place names on the map. Fixes for double casts and stray skill setups."
 }
