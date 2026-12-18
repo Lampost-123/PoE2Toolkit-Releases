@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.17.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.17.0/PoE2Toolkit-2026.12.17.0.zip",
-    "sha256":  "1fcfe445bd1604ceb48c0cf461c7cb4de4d40a5dce60b78af0604e3de5f64f75",
-    "notes":  "Fixed the map disappearing when you were on your own, such as after dying or clearing an area."
+    "version":  "2026.12.18.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.18.0/PoE2Toolkit-2026.12.18.0.zip",
+    "sha256":  "bf2f66c236dc99702100266d7923219730d7b92c8b8d56acd587327dd8076045",
+    "notes":  "Rares are scored for how many useful mods they carry and for top weapon rolls. The explosive count is read from the game, so the expedition plan follows it as you place them. A few more place names on the map. Fixes for double casts and stray skill setups."
 }
