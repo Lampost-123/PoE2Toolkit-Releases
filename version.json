@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.19.3",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.19.3/PoE2Toolkit-2026.12.19.3.zip",
-    "sha256":  "d4788730267d756fa4770a0fce2be20bcc251878314e9af85eec66a036fa695f",
-    "notes":  "Expedition planner upgrade: context-aware rune-chain valuation (each stone picks the best recipe for its place in the chain, with Power and duplicate handling), marker tiers and relic weights, robust explosive counts from the placement controller and HUD, localized rune reward pricing, map radius/range mods applied to the plan, a static thin trail after detonation, configurable scoring weights, replay snapshots, and more Grand Expedition interactables."
+    "version":  "2026.12.19.4",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.19.4/PoE2Toolkit-2026.12.19.4.zip",
+    "sha256":  "906ad398a49955086b47425391295360c5757d7a2e34c3dfb06b03acba058bc1",
+    "notes":  "Waystone mod tiers now read correctly; Liquid Verisium marks weak stones, counts directly from the bag, and uses value/carried-rune reroll advice; reliable valuable ground-drop alerts and undo planning; exchange order-book suggestions, area preloads, weighted atlas route and waystone map info; corrected ServerData inventory/controller reads and buried currency/unique chest weights."
 }
