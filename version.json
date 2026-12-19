@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.19.5",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.19.5/PoE2Toolkit-2026.12.19.5.zip",
-    "sha256":  "300568a3bee648363242d2b61dbd661b5f30e1f8188860081ab36d1ad87d9866",
-    "notes":  "Fix atlas labels and weighted route disappearing when the atlas has duplicate map ids (ToDictionary duplicate-key exception)."
+    "version":  "2026.12.19.6",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.19.6/PoE2Toolkit-2026.12.19.6.zip",
+    "sha256":  "79ae40f67115db7ebcdf01d3f26ddb6f5f17097fe8910a5849fd193d7a920563",
+    "notes":  "Atlas now has its own page under Map with map names, content filter, YOU ARE HERE, weighted route, rating threshold and clear guidance."
 }
