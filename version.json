@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.19.4",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.19.4/PoE2Toolkit-2026.12.19.4.zip",
-    "sha256":  "906ad398a49955086b47425391295360c5757d7a2e34c3dfb06b03acba058bc1",
-    "notes":  "Waystone mod tiers now read correctly; Liquid Verisium marks weak stones, counts directly from the bag, and uses value/carried-rune reroll advice; reliable valuable ground-drop alerts and undo planning; exchange order-book suggestions, area preloads, weighted atlas route and waystone map info; corrected ServerData inventory/controller reads and buried currency/unique chest weights."
+    "version":  "2026.12.19.5",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.19.5/PoE2Toolkit-2026.12.19.5.zip",
+    "sha256":  "300568a3bee648363242d2b61dbd661b5f30e1f8188860081ab36d1ad87d9866",
+    "notes":  "Fix atlas labels and weighted route disappearing when the atlas has duplicate map ids (ToDictionary duplicate-key exception)."
 }
