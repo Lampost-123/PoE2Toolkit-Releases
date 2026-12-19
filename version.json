@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.19.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.19.1/PoE2Toolkit-2026.12.19.1.zip",
-    "sha256":  "27b62dce9a342bd0cca703d9d34c2a3fb177ff4ff5aee0d54d326194c28c4c44",
-    "notes":  "Breaches show on the large map and minimap again. New: Settings, Troubleshooting, \u0027Save a problem report\u0027 puts a zip of the log and settings on your Desktop to send when something is wrong. The frame rate settings are now easy to find under Settings, General."
+    "version":  "2026.12.19.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.19.2/PoE2Toolkit-2026.12.19.2.zip",
+    "sha256":  "ae7cc09c0f168b398df25d6f2c37a096a03aa3689d8d3e5bc4e1f4d06bca58e5",
+    "notes":  "Expeditions: a line from you through your explosive spots on the large map and minimap, which after the blast follows where your explosives went. Auto-flask: a life flask can also be pressed while Corrupted Blood is on you (off by default, under Auto-flask)."
 }
