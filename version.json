@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.19.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.19.0/PoE2Toolkit-2026.12.19.0.zip",
-    "sha256":  "20ef5401ff8171f52b07f4f050147b132f66113d581b2e8816ffeac8ee96072f",
-    "notes":  "New menu: seven sections with tabs in place of the long page list, a search box that finds any setting by name, and a new look. Each sound setting now sits with its feature. Snipe: releasing it for you now follows your attack speed, letting go at the same point of the bow draw, so you no longer need to retune it. There is a switch and a release percentage on the Snipe page."
+    "version":  "2026.12.19.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.19.1/PoE2Toolkit-2026.12.19.1.zip",
+    "sha256":  "27b62dce9a342bd0cca703d9d34c2a3fb177ff4ff5aee0d54d326194c28c4c44",
+    "notes":  "Breaches show on the large map and minimap again. New: Settings, Troubleshooting, \u0027Save a problem report\u0027 puts a zip of the log and settings on your Desktop to send when something is wrong. The frame rate settings are now easy to find under Settings, General."
 }
