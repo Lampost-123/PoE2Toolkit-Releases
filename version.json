@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.20.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.20.1/PoE2Toolkit-2026.12.20.1.zip",
-    "sha256":  "96193aa0f24598f8ddca08901fd3d6431caadad6257d06ff7f0b44c49e0b7c2d",
-    "notes":  "Keep real placed charges when a normal waystone controller still reports 0 placed; ignore leftover explosive entities only when the detonator changes. Fixes the second-expedition charge loop and unfilled next-circle plan."
+    "version":  "2026.12.20.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.20.2/PoE2Toolkit-2026.12.20.2.zip",
+    "sha256":  "ff218783efa3780a00ca532ddf3f754e58e71d78f70d371dfc5f06c4d6c0187b",
+    "notes":  "Mana drain warning circle around Mana Siphon monsters; tooltips only hide prices and highlights they cover; landing circles require a validated throw before showing; atlas runs only on the visible atlas screen; quieter buff and held-back logs."
 }
