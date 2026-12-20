@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.20.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.20.2/PoE2Toolkit-2026.12.20.2.zip",
-    "sha256":  "ff218783efa3780a00ca532ddf3f754e58e71d78f70d371dfc5f06c4d6c0187b",
-    "notes":  "Mana drain warning circle around Mana Siphon monsters; tooltips only hide prices and highlights they cover; landing circles require a validated throw before showing; atlas runs only on the visible atlas screen; quieter buff and held-back logs."
+    "version":  "2026.12.20.3",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.20.3/PoE2Toolkit-2026.12.20.3.zip",
+    "sha256":  "805f61978d0dedfb1934e0faa3f4fcbeb00fcacb228ed7384a05948245fdd994",
+    "notes":  "Fix dig plan gaps during placement and stop ghost plans after detonation."
 }
