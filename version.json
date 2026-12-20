@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.20.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.20.0/PoE2Toolkit-2026.12.20.0.zip",
-    "sha256":  "56c31a5679ed7f157757fa42a61165a2b15b44c4b4e8ff6eb366f446e54c90aa",
-    "notes":  "Waystone info card redesigned beside the tooltip; Power Rune now empowers the other runes on the same remnant; mechanic markers clear when the source object is gone; Atlas route page; Always-on automation header switch plus startup and toggle banners."
+    "version":  "2026.12.20.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.20.1/PoE2Toolkit-2026.12.20.1.zip",
+    "sha256":  "96193aa0f24598f8ddca08901fd3d6431caadad6257d06ff7f0b44c49e0b7c2d",
+    "notes":  "Keep real placed charges when a normal waystone controller still reports 0 placed; ignore leftover explosive entities only when the detonator changes. Fixes the second-expedition charge loop and unfilled next-circle plan."
 }
