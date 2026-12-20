@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.20.3",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.20.3/PoE2Toolkit-2026.12.20.3.zip",
-    "sha256":  "805f61978d0dedfb1934e0faa3f4fcbeb00fcacb228ed7384a05948245fdd994",
-    "notes":  "Fix dig plan gaps during placement and stop ghost plans after detonation."
+    "version":  "2026.12.20.4",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.20.4/PoE2Toolkit-2026.12.20.4.zip",
+    "sha256":  "52ccf7266e10e64cae892c7b9d3a90fcf32f9ca0bbbf925c775b88fe41decdc6",
+    "notes":  "Memory-backed alerts and skill tracker, confirmed flask use, tracked input safety, config recovery, price freshness, landing/dig fixes, and warning/trail clipping."
 }
