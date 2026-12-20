@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.19.6",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.19.6/PoE2Toolkit-2026.12.19.6.zip",
-    "sha256":  "79ae40f67115db7ebcdf01d3f26ddb6f5f17097fe8910a5849fd193d7a920563",
-    "notes":  "Atlas now has its own page under Map with map names, content filter, YOU ARE HERE, weighted route, rating threshold and clear guidance."
+    "version":  "2026.12.20.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.20.0/PoE2Toolkit-2026.12.20.0.zip",
+    "sha256":  "56c31a5679ed7f157757fa42a61165a2b15b44c4b4e8ff6eb366f446e54c90aa",
+    "notes":  "Waystone info card redesigned beside the tooltip; Power Rune now empowers the other runes on the same remnant; mechanic markers clear when the source object is gone; Atlas route page; Always-on automation header switch plus startup and toggle banners."
 }
