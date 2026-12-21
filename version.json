@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.20.4",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.20.4/PoE2Toolkit-2026.12.20.4.zip",
-    "sha256":  "52ccf7266e10e64cae892c7b9d3a90fcf32f9ca0bbbf925c775b88fe41decdc6",
-    "notes":  "Memory-backed alerts and skill tracker, confirmed flask use, tracked input safety, config recovery, price freshness, landing/dig fixes, and warning/trail clipping."
+    "version":  "2026.12.21.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.21.0/PoE2Toolkit-2026.12.21.0.zip",
+    "sha256":  "85ea076c98681574951052cfaa306bf08eaa870c222bd73fef85ed09f499d42f",
+    "notes":  "Expedition planner: routes to rune stones first and uses every explosive you have. It picks the best recipe on each stone, highlights it with PICK, and can pick it for you. A remnant with no reward chosen says NO REWARD PICKED; a chosen one gets a tick. Each blast shows a hit or miss badge for every remnant, with a preview of what a placement will catch. Larger explosive radius from map mods is now counted. Reroll hints are only shown for stones worth it. A second expedition in the same map now gets its own plan. The detonator spot and draft route are remembered. General overlay polish.\nDrop value tags: placed beside the game\u0027s item labels instead of on top of them, and shown only from 100 ex by default (changeable in the menu under Value bands).\nMana Siphon: the ring now covers 40 cells and is animated so it is easy to tell apart.\nFreezing Mark: recast straight away when its damage buff runs out, instead of waiting up to 20 seconds."
 }
