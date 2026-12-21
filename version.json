@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.21.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.21.1/PoE2Toolkit-2026.12.21.1.zip",
-    "sha256":  "a9e836c387779c1364e88c73e71a0873af9762d1b13f8b0a1c1107389df54635",
-    "notes":  "New slab player bar with brighter colours, mini slab monster bars, animated debuff badges, quieter alerts (max 3), overlay hidden on loading screens and closes with the atlas, warning visual polish."
+    "version":  "2026.12.21.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.21.2/PoE2Toolkit-2026.12.21.2.zip",
+    "sha256":  "ceccc0a97efaffe4d5320bccde06999eb8117065851b7df580cca36d9e151365",
+    "notes":  "Expedition dig planner with rune stone routes, best-loot ranking on logbooks, Ember warning overlay, tablet highlighter (valuable tablets framed by mod grade, unrated mods flagged), glow and frame-time improvements, breathing gold frames on great rune stone tables, steadier auto cast skill list."
 }
