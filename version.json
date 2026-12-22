@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.22.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.22.1/PoE2Toolkit-2026.12.22.1.zip",
-    "sha256":  "b558d2df29a7545b42194b29e4f7f351b9f4c496558d933a0e60b77cc92bc274",
-    "notes":  "Click repeat: hold Shift (or Control) and the left button over your bag or town stash and drag across items; each item the mouse reaches gets one click, never two on the same item. Off by default, with switches on the Home page. Ground drops: valuable items get a layered frame with brackets, diamonds and sparkles that stays on the item, and their value on a gilt plaque; uniques are priced by their picture even when they drop as a plain base; drops no longer vanish when the item position was read wrong; the alert value is set in the menu (default 100 ex); the drop cue has several voices to pick from. Waystone card shows effectiveness and monster rarity. Tablets show their score on hover. Rune stones and remnants are checked against the reward list on entry, and unpriced rewards are listed. Remnants that load late are no longer skipped."
+    "version":  "2026.12.22.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.22.2/PoE2Toolkit-2026.12.22.2.zip",
+    "sha256":  "2d1e5ec4644c71227338cb1ac157cf34fb8c0b30867dcef54b094f1292fba41c",
+    "notes":  "The gold frame and value plate on valuable ground drops now always show for a drop worth your alert amount, whatever the ring switch is set to. The switch is now called \u0027Ring when one drops\u0027 and only controls the sound."
 }
