@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.21.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.21.2/PoE2Toolkit-2026.12.21.2.zip",
-    "sha256":  "ceccc0a97efaffe4d5320bccde06999eb8117065851b7df580cca36d9e151365",
-    "notes":  "Expedition dig planner with rune stone routes, best-loot ranking on logbooks, Ember warning overlay, tablet highlighter (valuable tablets framed by mod grade, unrated mods flagged), glow and frame-time improvements, breathing gold frames on great rune stone tables, steadier auto cast skill list."
+    "version":  "2026.12.22.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.22.0/PoE2Toolkit-2026.12.22.0.zip",
+    "sha256":  "afb82a0a37d49e40b3f28a21e4462b72c05db9cb4fac59e1e55892d29d0632d5",
+    "notes":  "Tablets are graded by a tiered value table with the roll of each mod counted, so a rare tablet\u0027s frame says how good its mods are. Waystones and logbooks in your bag and stash are framed for Grand Expeditions: waystones by the stats their mods add (effectiveness, monster rarity, item rarity, pack size) and mod count, logbooks by rumours. Item drops: a value threshold you set (default 100 ex) for the flash and a tiered bell sound, uniques spotted by their picture, and the highlight box now follows the item. The Classic, Angular and Arcs player bars match the new bar style, with the shield over the whole bar. A small skull marks Volatile orbs. The auto-cast list no longer jumps around."
 }
