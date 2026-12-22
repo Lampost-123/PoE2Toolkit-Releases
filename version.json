@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.22.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.22.2/PoE2Toolkit-2026.12.22.2.zip",
-    "sha256":  "2d1e5ec4644c71227338cb1ac157cf34fb8c0b30867dcef54b094f1292fba41c",
-    "notes":  "The gold frame and value plate on valuable ground drops now always show for a drop worth your alert amount, whatever the ring switch is set to. The switch is now called \u0027Ring when one drops\u0027 and only controls the sound."
+    "version":  "2026.12.22.3",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.22.3/PoE2Toolkit-2026.12.22.3.zip",
+    "sha256":  "71179c28d8892807f3c40f4daaf832bb44388b29c7ee00a061918e11b92a52c8",
+    "notes":  "Fixes: settings below zero are kept, no key stays stuck down, drops are not counted twice, and flask cooldowns only start when the key was sent. Smoother: less waiting on map, atlas and dig route work. Cast tracker tiles show the game\u0027s exact time left. New, still being checked in game: island rumour ratings, tiers at the Well of Souls, a list of the runes already carried at a dig, and a notice after a game patch if something can no longer be read. New marks for things that chase you or are about to blow up are in the Map menu; new setups have them off."
 }
