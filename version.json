@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.22.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.22.0/PoE2Toolkit-2026.12.22.0.zip",
-    "sha256":  "afb82a0a37d49e40b3f28a21e4462b72c05db9cb4fac59e1e55892d29d0632d5",
-    "notes":  "Tablets are graded by a tiered value table with the roll of each mod counted, so a rare tablet\u0027s frame says how good its mods are. Waystones and logbooks in your bag and stash are framed for Grand Expeditions: waystones by the stats their mods add (effectiveness, monster rarity, item rarity, pack size) and mod count, logbooks by rumours. Item drops: a value threshold you set (default 100 ex) for the flash and a tiered bell sound, uniques spotted by their picture, and the highlight box now follows the item. The Classic, Angular and Arcs player bars match the new bar style, with the shield over the whole bar. A small skull marks Volatile orbs. The auto-cast list no longer jumps around."
+    "version":  "2026.12.22.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.22.1/PoE2Toolkit-2026.12.22.1.zip",
+    "sha256":  "b558d2df29a7545b42194b29e4f7f351b9f4c496558d933a0e60b77cc92bc274",
+    "notes":  "Click repeat: hold Shift (or Control) and the left button over your bag or town stash and drag across items; each item the mouse reaches gets one click, never two on the same item. Off by default, with switches on the Home page. Ground drops: valuable items get a layered frame with brackets, diamonds and sparkles that stays on the item, and their value on a gilt plaque; uniques are priced by their picture even when they drop as a plain base; drops no longer vanish when the item position was read wrong; the alert value is set in the menu (default 100 ex); the drop cue has several voices to pick from. Waystone card shows effectiveness and monster rarity. Tablets show their score on hover. Rune stones and remnants are checked against the reward list on entry, and unpriced rewards are listed. Remnants that load late are no longer skipped."
 }
