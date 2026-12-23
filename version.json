@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.23.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.23.1/PoE2Toolkit-2026.12.23.1.zip",
-    "sha256":  "e01bd43fc13b41c82052192ea14eec717d3842c3a8faedddcab6f24547803f59",
-    "notes":  "New: a profit tracker. It records the currency you pick up, what you sell, trade and spend, per character, and shows it in exalted, chaos or divine at poe.ninja rates, with a searchable history, map runs and your market tab. Gear only counts once it is sold.\nNew look: the menu is larger, has its own artwork and clearer names, and the toolkit has a new icon. All looks are on one page under Settings, Looks. This update sets everyone\u0027s looks for warnings, health bars, life and mana and routes to the new defaults once; pick your own again there if you prefer.\nBoss warnings: circles now come from the game\u0027s own effects at their real size, stay in place while you move, count down to the blast and hold while the game is paused. Dashes, cyclones, heavy blows, falling rocks and moon beams are marked too, and there are three new styles.\nExpeditions: a rune bar shows the runes you carry and how many stones your route hits and misses, a notice tells you of very valuable stones, and rerolls are only suggested for stones with 4 rune slots or fewer.\nAlso: painted map icons, one marker and a thin line for each abyss, a choice of which waystone stats matter, skill icons without copying the screen, and a notice when an update is out. Things you cannot fight no longer get health bars, and drop highlights no longer show another item\u0027s name."
+    "version":  "2026.12.23.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.23.2/PoE2Toolkit-2026.12.23.2.zip",
+    "sha256":  "1a172883d69b4fd6529aabb061fa70f53154528c12ac1526f0c0f1c9d625d9a6",
+    "notes":  "A key that picks up loot for you, a clear score on every waystone, and price tags on tablets worth selling."
 }
