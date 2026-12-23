@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.23.3",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.23.3/PoE2Toolkit-2026.12.23.3.zip",
-    "sha256":  "7832b9525ba334217bac36ed180aa134b4eeb084b180ed457b5456d463569cc2",
-    "notes":  "The ground picker no longer misses the item under your mouse, and planning an expedition route no longer makes the overlay stutter."
+    "version":  "2026.12.23.4",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.23.4/PoE2Toolkit-2026.12.23.4.zip",
+    "sha256":  "bf8c74c13edf6f281c485390b0f387e28f9be0d978bc989f02b425e5a753138d",
+    "notes":  "The profit tracker counts all your market sales, expedition routes go for the valuable stones, and the ground picker no longer gets stuck after a Snipe."
 }
