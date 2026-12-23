@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.22.4",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.22.4/PoE2Toolkit-2026.12.22.4.zip",
-    "sha256":  "a6e55c60aae9f7a684c5753bb92d275ce9e5f8d944f6c9d8d909189bc5623be5",
-    "notes":  "Fixes: atlas names go as soon as you close the atlas. Explosions, auras and other things you cannot fight no longer get health bars, and auto cast ignores them. The explosive count no longer picks up a wrong number. Smoother: far fewer pauses when entering areas and from flasks, vendor highlights, skill pictures, clicks and tooltips. New, still being checked in game: a rebuilt F12 menu with grouped pages, dropdowns and a search across every setting; a white ring that marks you on the large map (size, colour and off switch are on the Map icons page); and a route line that stays level on bridges."
+    "version":  "2026.12.23.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.23.0/PoE2Toolkit-2026.12.23.0.zip",
+    "sha256":  "dee3f6a56d0a273783a2db96f9dcc8fed1c92e6d0ea466468c242d53769c888d",
+    "notes":  "Fixes: warnings stay on the monster casting them, no longer flicker, and stay smooth in big fights. Price tags on drops hold still. Atlas map names and island rumours show again without holding Alt. Flask charges are read right through a drink, so empty flasks are not pressed. Liquid Verisium is counted again. The reward click is called off if the panel closes first. Boss timings are kept when the game closes. Expeditions: routes find more of the rune stones, end on the biggest one more often, take stones worth 5 divine or more early, pick up rarity and drop boosts when it costs no stone, and recover faster from a misplaced explosive. New look: stone advice now hangs under the game\u0027s rune frame, with a purple strip when a reroll is worth it, and rare monsters are a bold horned head on the map."
 }
