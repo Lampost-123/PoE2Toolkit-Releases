@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.23.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.23.2/PoE2Toolkit-2026.12.23.2.zip",
-    "sha256":  "1a172883d69b4fd6529aabb061fa70f53154528c12ac1526f0c0f1c9d625d9a6",
-    "notes":  "A key that picks up loot for you, a clear score on every waystone, and price tags on tablets worth selling."
+    "version":  "2026.12.23.3",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.23.3/PoE2Toolkit-2026.12.23.3.zip",
+    "sha256":  "7832b9525ba334217bac36ed180aa134b4eeb084b180ed457b5456d463569cc2",
+    "notes":  "The ground picker no longer misses the item under your mouse, and planning an expedition route no longer makes the overlay stutter."
 }
