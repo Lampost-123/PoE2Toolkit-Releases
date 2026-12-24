@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.24.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.24.0/PoE2Toolkit-2026.12.24.0.zip",
-    "sha256":  "441cd2c90d70ec8360689e90774c285153d3df0468049156bf4dd2806174d50a",
-    "notes":  "The game update hid the damage figures above your skills and gave the expedition planner the wrong number of explosives. Both are right again. Monster health bars are plainer, and explosions near you now show how far they reach."
+    "version":  "2026.12.24.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.24.1/PoE2Toolkit-2026.12.24.1.zip",
+    "sha256":  "12a16bce5683991a5002182585dae7e31048ce29b703f4d3d437a3e6e4e0129a",
+    "notes":  "Craft your tablets by pressing one key: the app picks the orb, shows what each tablet is worth and keeps your wins, costs and profit. The profit tracker now finds sales it used to miss, and loot names work again after very large expeditions."
 }
