@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.23.4",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.23.4/PoE2Toolkit-2026.12.23.4.zip",
-    "sha256":  "bf8c74c13edf6f281c485390b0f387e28f9be0d978bc989f02b425e5a753138d",
-    "notes":  "The profit tracker counts all your market sales, expedition routes go for the valuable stones, and the ground picker no longer gets stuck after a Snipe."
+    "version":  "2026.12.24.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.24.0/PoE2Toolkit-2026.12.24.0.zip",
+    "sha256":  "441cd2c90d70ec8360689e90774c285153d3df0468049156bf4dd2806174d50a",
+    "notes":  "The game update hid the damage figures above your skills and gave the expedition planner the wrong number of explosives. Both are right again. Monster health bars are plainer, and explosions near you now show how far they reach."
 }
