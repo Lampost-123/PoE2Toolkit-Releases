@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.24.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.24.1/PoE2Toolkit-2026.12.24.1.zip",
-    "sha256":  "12a16bce5683991a5002182585dae7e31048ce29b703f4d3d437a3e6e4e0129a",
-    "notes":  "Craft your tablets by pressing one key: the app picks the orb, shows what each tablet is worth and keeps your wins, costs and profit. The profit tracker now finds sales it used to miss, and loot names work again after very large expeditions."
+    "version":  "2026.12.24.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.24.2/PoE2Toolkit-2026.12.24.2.zip",
+    "sha256":  "3f49c745d5e9fee1cb6d3e7259da2895b1aa3f96ba5f022c255b08544ac0c2f2",
+    "notes":  "A new bar and marks on the ground guide you through each abyss, and the crafting window has new artwork and a clearer layout. Sales of crafted tablets are also recognised more reliably."
 }
