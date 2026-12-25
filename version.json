@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.24.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.24.2/PoE2Toolkit-2026.12.24.2.zip",
-    "sha256":  "3f49c745d5e9fee1cb6d3e7259da2895b1aa3f96ba5f022c255b08544ac0c2f2",
-    "notes":  "A new bar and marks on the ground guide you through each abyss, and the crafting window has new artwork and a clearer layout. Sales of crafted tablets are also recognised more reliably."
+    "version":  "2026.12.25.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.25.0/PoE2Toolkit-2026.12.25.0.zip",
+    "sha256":  "7079355efda4a36d68d975fb5f2cdeab57525a5dd480ce8ddb9f8ea1d9b2f4e2",
+    "notes":  "Routes take more rune stones and are kept through a trip to your hideout, and a deadly expedition attack is now marked."
 }
