@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.25.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.25.1/PoE2Toolkit-2026.12.25.1.zip",
-    "sha256":  "931a3f0428d94a10ddde1d7075cc5a781db48d686157e334578f91ee9896c6cb",
-    "notes":  "Expedition routes now go by way of rare currency chests when that costs no rune stone."
+    "version":  "2026.12.25.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.25.2/PoE2Toolkit-2026.12.25.2.zip",
+    "sha256":  "1518e4bc16187d2d8430c3bb0fa3e27cc33644678c69f786fb4c17eddc7efe7e",
+    "notes":  "The whole overlay is now drawn by your graphics card with Direct3D 11: smoother, steadier, and with a new look."
 }
