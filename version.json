@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.25.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.25.0/PoE2Toolkit-2026.12.25.0.zip",
-    "sha256":  "7079355efda4a36d68d975fb5f2cdeab57525a5dd480ce8ddb9f8ea1d9b2f4e2",
-    "notes":  "Routes take more rune stones and are kept through a trip to your hideout, and a deadly expedition attack is now marked."
+    "version":  "2026.12.25.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.25.1/PoE2Toolkit-2026.12.25.1.zip",
+    "sha256":  "931a3f0428d94a10ddde1d7075cc5a781db48d686157e334578f91ee9896c6cb",
+    "notes":  "Expedition routes now go by way of rare currency chests when that costs no rune stone."
 }
