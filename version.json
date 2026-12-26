@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.25.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.25.2/PoE2Toolkit-2026.12.25.2.zip",
-    "sha256":  "1518e4bc16187d2d8430c3bb0fa3e27cc33644678c69f786fb4c17eddc7efe7e",
-    "notes":  "The whole overlay is now drawn by your graphics card with Direct3D 11: smoother, steadier, and with a new look."
+    "version":  "2026.12.26.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.26.0/PoE2Toolkit-2026.12.26.0.zip",
+    "sha256":  "5032b3cb9fc200d6233bda2a21e1bc60f2a80093c6592679788524b04f77b9b1",
+    "notes":  "Auto cast has a new page that tells you why a skill is waiting, and expedition routes got smarter."
 }
