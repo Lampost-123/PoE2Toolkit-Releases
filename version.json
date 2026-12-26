@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.26.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.26.1/PoE2Toolkit-2026.12.26.1.zip",
-    "sha256":  "a0d55a689e5ba20dbc79847cce9751fc135a24726ba3adde201c74725ac66da2",
-    "notes":  "The toolkit now remembers the gear you buy and what it cost you."
+    "version":  "2026.12.26.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.26.2/PoE2Toolkit-2026.12.26.2.zip",
+    "sha256":  "f3bbbce6c69255f0d28b85c2debdfa3c2e1f90a13797efea7f06e948932b8bb3",
+    "notes":  "The crafting window now does waystones as well as tablets."
 }
