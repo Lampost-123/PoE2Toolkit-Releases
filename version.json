@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.26.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.26.0/PoE2Toolkit-2026.12.26.0.zip",
-    "sha256":  "5032b3cb9fc200d6233bda2a21e1bc60f2a80093c6592679788524b04f77b9b1",
-    "notes":  "Auto cast has a new page that tells you why a skill is waiting, and expedition routes got smarter."
+    "version":  "2026.12.26.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.26.1/PoE2Toolkit-2026.12.26.1.zip",
+    "sha256":  "a0d55a689e5ba20dbc79847cce9751fc135a24726ba3adde201c74725ac66da2",
+    "notes":  "The toolkit now remembers the gear you buy and what it cost you."
 }
