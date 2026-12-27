@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.27.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.27.0/PoE2Toolkit-2026.12.27.0.zip",
-    "sha256":  "cb958d762cbb3efb9f724de3b43b9b5d78e907efc3d9e3146dadddb1a4854c08",
-    "notes":  "Fewer lost casts, an atlas finder that remembers, and no more short pauses in big logbooks."
+    "version":  "2026.12.27.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.27.1/PoE2Toolkit-2026.12.27.1.zip",
+    "sha256":  "6db5aff58395afb9a1c3b80f3f8917a312fa2e1dd1dd146309446e2d1c0e4e4e",
+    "notes":  "Search the atlas, and get more runes out of Grand Expeditions."
 }
