@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.27.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.27.1/PoE2Toolkit-2026.12.27.1.zip",
-    "sha256":  "6db5aff58395afb9a1c3b80f3f8917a312fa2e1dd1dd146309446e2d1c0e4e4e",
-    "notes":  "Search the atlas, and get more runes out of Grand Expeditions."
+    "version":  "2026.12.27.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.27.2/PoE2Toolkit-2026.12.27.2.zip",
+    "sha256":  "def2a107f3614e14e8060538d3a70bf19ac7fc6547cc5eb46ebedd72b714ba98",
+    "notes":  "Grand Expeditions now lead you from spot to spot, with a few fixes for routes and the atlas."
 }
