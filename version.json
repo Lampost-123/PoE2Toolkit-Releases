@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.26.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.26.2/PoE2Toolkit-2026.12.26.2.zip",
-    "sha256":  "f3bbbce6c69255f0d28b85c2debdfa3c2e1f90a13797efea7f06e948932b8bb3",
-    "notes":  "The crafting window now does waystones as well as tablets."
+    "version":  "2026.12.27.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.27.0/PoE2Toolkit-2026.12.27.0.zip",
+    "sha256":  "cb958d762cbb3efb9f724de3b43b9b5d78e907efc3d9e3146dadddb1a4854c08",
+    "notes":  "Fewer lost casts, an atlas finder that remembers, and no more short pauses in big logbooks."
 }
