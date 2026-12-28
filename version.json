@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.27.3",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.27.3/PoE2Toolkit-2026.12.27.3.zip",
-    "sha256":  "9cf9d0b4c26fdb70bb5665af670c909b53c936851b9839773d19b9302659858d",
-    "notes":  "Every kind of tablet has new prices, and the atlas finder can look at the parts of the atlas you have not seen yet."
+    "version":  "2026.12.28.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.28.0/PoE2Toolkit-2026.12.28.0.zip",
+    "sha256":  "c13f2cdbceeb1974503b10b478d642d192ec9cc9968ba7564840afb2651c7289",
+    "notes":  "Overseer tablets can be worth far more than the toolkit said."
 }
