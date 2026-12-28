@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.28.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.28.0/PoE2Toolkit-2026.12.28.0.zip",
-    "sha256":  "c13f2cdbceeb1974503b10b478d642d192ec9cc9968ba7564840afb2651c7289",
-    "notes":  "Overseer tablets can be worth far more than the toolkit said."
+    "version":  "2026.12.28.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.28.1/PoE2Toolkit-2026.12.28.1.zip",
+    "sha256":  "c72bd1036c86a5bcd223f0d160a4760a2b57d383d6a8df8e5385dcf8c73714c2",
+    "notes":  "Bug fixes and smaller improvements across the toolkit."
 }
