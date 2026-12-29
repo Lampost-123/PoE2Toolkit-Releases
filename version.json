@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.28.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.28.1/PoE2Toolkit-2026.12.28.1.zip",
-    "sha256":  "c72bd1036c86a5bcd223f0d160a4760a2b57d383d6a8df8e5385dcf8c73714c2",
-    "notes":  "Bug fixes and smaller improvements across the toolkit."
+    "version":  "2026.12.29.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.29.0/PoE2Toolkit-2026.12.29.0.zip",
+    "sha256":  "05328571f5dac1340df53ff0e6f4c03d770f3ba555a96851aa50d718723f52fd",
+    "notes":  "The waves an expedition\u0027s remnants send out are easier to read."
 }
