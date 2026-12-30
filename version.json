@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.30.4",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.4/PoE2Toolkit-2026.12.30.4.zip",
-    "sha256":  "fce5e3ea08a19fb412dcc13e6f949ab9206d6b99a255844eb0a6df33b8431203",
-    "notes":  "They only worked with the game in English."
+    "version":  "2026.12.30.5",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.5/PoE2Toolkit-2026.12.30.5.zip",
+    "sha256":  "e9fa32056f9d38c58c028c42bfb6b0ee6270e047e2987c14714cff8c7c30f76c",
+    "notes":  "And in the Delirium fog, a line leads you to the nearest shard."
 }
