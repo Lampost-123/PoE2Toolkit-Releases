@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.30.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.1/PoE2Toolkit-2026.12.30.1.zip",
-    "sha256":  "2cd70c447b7a8e9d45c76f489cd57b36e5ef662b6cca1b09d28c642490302df4",
-    "notes":  "The crafting key now gets the best tablets into your map with one press."
+    "version":  "2026.12.30.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.2/PoE2Toolkit-2026.12.30.2.zip",
+    "sha256":  "ac372b6e5863cc2209901ab6b55e853a1197b498145a810e0122f64232a31faf",
+    "notes":  "\"Take me there\" and the edge scan could press on your open inventory and take off a ring."
 }
