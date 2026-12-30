@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.29.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.29.2/PoE2Toolkit-2026.12.29.2.zip",
-    "sha256":  "57d5a8abee25e8d66c67a7950444020fb8940d2d589bf631c771646b537d9a2d",
-    "notes":  "Tablets with four good mods were priced far too low. Grand Expeditions get their own window."
+    "version":  "2026.12.30.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.0/PoE2Toolkit-2026.12.30.0.zip",
+    "sha256":  "6a1c151cb73215968f513efdbb6acaab4b34013a209aa78d32e92246ed80d5ec",
+    "notes":  "It is now sorted by what you are doing, with shorter pages, and all your keys are on one page. Your settings stay as they are."
 }
