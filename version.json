@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.30.2",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.2/PoE2Toolkit-2026.12.30.2.zip",
-    "sha256":  "ac372b6e5863cc2209901ab6b55e853a1197b498145a810e0122f64232a31faf",
-    "notes":  "\"Take me there\" and the edge scan could press on your open inventory and take off a ring."
+    "version":  "2026.12.30.3",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.3/PoE2Toolkit-2026.12.30.3.zip",
+    "sha256":  "ce37287efe17e9f04de6496494a7c7d701e352403ec8da56e2ff6c72b664fa8c",
+    "notes":  "Since 2026.12.29.2, updates failed with \"The update could not be installed\". This one goes in."
 }
