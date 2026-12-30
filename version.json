@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.30.0",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.0/PoE2Toolkit-2026.12.30.0.zip",
-    "sha256":  "6a1c151cb73215968f513efdbb6acaab4b34013a209aa78d32e92246ed80d5ec",
-    "notes":  "It is now sorted by what you are doing, with shorter pages, and all your keys are on one page. Your settings stay as they are."
+    "version":  "2026.12.30.1",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.1/PoE2Toolkit-2026.12.30.1.zip",
+    "sha256":  "2cd70c447b7a8e9d45c76f489cd57b36e5ef662b6cca1b09d28c642490302df4",
+    "notes":  "The crafting key now gets the best tablets into your map with one press."
 }
