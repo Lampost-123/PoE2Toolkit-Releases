@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.30.3",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.3/PoE2Toolkit-2026.12.30.3.zip",
-    "sha256":  "ce37287efe17e9f04de6496494a7c7d701e352403ec8da56e2ff6c72b664fa8c",
-    "notes":  "Since 2026.12.29.2, updates failed with \"The update could not be installed\". This one goes in."
+    "version":  "2026.12.30.4",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.4/PoE2Toolkit-2026.12.30.4.zip",
+    "sha256":  "fce5e3ea08a19fb412dcc13e6f949ab9206d6b99a255844eb0a6df33b8431203",
+    "notes":  "They only worked with the game in English."
 }
