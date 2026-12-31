@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.31.1",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.31.1/PoE2Toolkit-2026.12.31.1.zip",
-    "sha256":  "d500a264192349e8f61a7e78083746fb49f081fc139eb9ba956f599b16c1a7f7",
-    "notes":  "Changes: Ground picker, Change log, Auto-open, Auto cast, Tablets, Abyss"
+    "version":  "2026.12.31.2",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.31.2/PoE2Toolkit-2026.12.31.2.zip",
+    "sha256":  "db2c1133d734b50b8bd791cb58002eb9edf94b47b4a55a576ffe0d36b54814bf",
+    "notes":  "Changes: Map crafting"
 }
