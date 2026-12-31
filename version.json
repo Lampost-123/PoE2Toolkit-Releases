@@ -1,6 +1,6 @@
 {
-    "version":  "2026.12.30.5",
-    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.30.5/PoE2Toolkit-2026.12.30.5.zip",
-    "sha256":  "e9fa32056f9d38c58c028c42bfb6b0ee6270e047e2987c14714cff8c7c30f76c",
-    "notes":  "And in the Delirium fog, a line leads you to the nearest shard."
+    "version":  "2026.12.31.0",
+    "url":  "https://github.com/Lampost-123/PoE2Toolkit-Releases/releases/download/v2026.12.31.0/PoE2Toolkit-2026.12.31.0.zip",
+    "sha256":  "d1a79fcf11b97fd091f410ea0c4aeb08b3e02227531bd91c0387bc895e23fb98",
+    "notes":  "Also better Delirium warnings and stronger routes in Grand Expeditions."
 }
